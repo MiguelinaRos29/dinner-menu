@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dinner Menu 🍽️</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: #0a0a0a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Courier New', monospace;
+      color: #fff;
+      overflow: hidden;
+    }
+    .bg {
+      position: fixed; inset: 0; z-index: 0;
+      background: radial-gradient(ellipse at 20% 50%, #1a0a2e 0%, #0a0a0a 60%),
+                  radial-gradient(ellipse at 80% 20%, #0d1f2d 0%, transparent 60%);
+    }
+    .stars {
+      position: fixed; inset: 0; z-index: 0;
+      background-image:
+        radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 40% 70%, rgba(255,255,255,0.2) 0%, transparent 100%),
+        radial-gradient(1px 1px at 70% 30%, rgba(255,255,255,0.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 80%, rgba(255,255,255,0.15) 0%, transparent 100%),
+        radial-gradient(1px 1px at 55% 50%, rgba(255,255,255,0.2) 0%, transparent 100%);
+    }
+    .container {
+      position: relative; z-index: 1;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .logo {
+      font-size: 4rem;
+      margin-bottom: 10px;
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 900;
+      letter-spacing: 8px;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #00d4ff, #7b2fff, #ff6b6b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: #888;
+      letter-spacing: 4px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      margin-bottom: 50px;
+    }
+    .btn-start {
+      background: linear-gradient(135deg, #00d4ff, #7b2fff);
+      border: none;
+      color: white;
+      padding: 18px 50px;
+      font-size: 1rem;
+      font-family: 'Courier New', monospace;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      cursor: pointer;
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 0 30px rgba(0, 212, 255, 0.3);
+    }
+    .btn-start:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 50px rgba(0, 212, 255, 0.5);
+    }
+    .btn-start:active { transform: translateY(0); }
+    .hours {
+      margin-top: 40px;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .hour-badge {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      color: #aaa;
+    }
+    .hour-badge span {
+      display: block;
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+    .hour-badge strong {
+      color: #00d4ff;
+      font-size: 0.7rem;
+    }
+    .version {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      color: #333;
+      font-size: 0.65rem;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="stars"></div>
+
+  <div class="container">
+    <div class="logo">🍽️</div>
+    <h1>Dinner Menu</h1>
+    <p class="subtitle">Selección de menú por horario</p>
+
+    <button class="btn-start" onclick="iniciarAplicacion()">
+      ▶ Iniciar pedido
+    </button>
+
+    <div class="hours">
+      <div class="hour-badge">
+        <span>🌅</span>
+        <strong>06:00 — 11:59</strong><br/>
+        DESAYUNO
+      </div>
+      <div class="hour-badge">
+        <span>☀️</span>
+        <strong>12:00 — 16:59</strong><br/>
+        COMIDA
+      </div>
+      <div class="hour-badge">
+        <span>🌙</span>
+        <strong>17:00 — 23:59</strong><br/>
+        CENA
+      </div>
+    </div>
+  </div>
+
+  <div class="version">DINNER MENU v1.0 — JavaScript Puro</div>
+
+  <script src="dinner-menu.js"></script>
+</body>
+</html>

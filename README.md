@@ -1,96 +1,96 @@
-# 🍽️ Dinner Menu — JavaScript Puro
+# Dinner Menu — JavaScript Puro
 
-Proyecto del Bootcamp Full Stack · Open Consultech
-
----
-
-## 📋 Descripción
-
-Aplicación de selección de menú de restaurante en **JavaScript puro** (sin frameworks ni librerías externas). Basada en prompts y alerts nativos del navegador, determina el menú disponible según la hora que introduce el cliente y le guía por la selección de platos.
+Proyecto del Bootcamp Full Stack · Miguelina Rosario
 
 ---
 
-## 🚀 Cómo ejecutar
+## Descripcion
+
+Aplicacion de seleccion de menu de restaurante en **JavaScript puro** (sin frameworks ni librerias externas). Basada en prompts y alerts nativos del navegador, determina el menu disponible segun la hora que introduce el cliente y le guia por la seleccion de platos.
+
+---
+
+## Como ejecutar
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/dinner-menu.git
+   git clone https://github.com/MiguelinaRos29/dinner-menu.git
    cd dinner-menu
    ```
 
 2. Abre `index.html` directamente en el navegador (doble clic) o usa Live Server en VS Code.
 
-3. Pulsa el botón **▶ Iniciar pedido** y sigue las instrucciones.
+3. Pulsa el boton **Iniciar pedido** y sigue las instrucciones.
 
-> También puedes copiar `dinner-menu.js` directamente en [CodePen](https://codepen.io) o cualquier sandbox JS.
+> Tambien puedes copiar `dinner-menu.js` directamente en [CodePen](https://codepen.io) o cualquier sandbox JS.
 
 ---
 
-## 🕐 Lógica de horarios
+## Logica de horarios
 
-| Hora introducida | Menú asignado |
+| Hora introducida | Menu asignado |
 |---|---|
-| 06:00 — 11:59 | 🌅 **DESAYUNO** |
-| 12:00 — 16:59 | ☀️ **LUNCH / COMIDA** |
-| 17:00 — 23:59 | 🌙 **CENA** |
+| 06:00 — 11:59 | DESAYUNO |
+| 12:00 — 16:59 | LUNCH / COMIDA |
+| 17:00 — 23:59 | CENA |
 
 ---
 
-## 🍴 Estructura de cada menú
+## Estructura de cada menu
 
-Cada menú tiene **3 platos** con **3 opciones** y **precios**:
+Cada menu tiene **3 platos** con **3 opciones** y **precios**:
 
-### 🌅 Desayuno
+### Desayuno
 | Plato | Opciones |
 |---|---|
-| Principal | TOSTADAS (2€) · CEREALES (1.5€) · CROISSANT (2.5€) |
-| Secundario | ZUMO (1€) · CAFE (1.5€) · TE (1€) |
-| Postre | FRUTA (1.5€) · YOGURT (1€) · BIZCOCHO (2€) |
+| Principal | TOSTADAS (2EUR) · CEREALES (1.5EUR) · CROISSANT (2.5EUR) |
+| Secundario | ZUMO (1EUR) · CAFE (1.5EUR) · TE (1EUR) |
+| Postre | FRUTA (1.5EUR) · YOGURT (1EUR) · BIZCOCHO (2EUR) |
 | Extras | MANTEQUILLA · MERMELADA · ZUMO EXTRA |
 
-### ☀️ Comida / Lunch
+### Comida / Lunch
 | Plato | Opciones |
 |---|---|
-| Principal | PASTA (3€) · ARROZ (2€) · ALUBIAS (4€) |
-| Secundario | CARNE (3€) · PESCADO (1.5€) · HAMBURGUESA (4€) |
-| Postre | CAFE (1€) · FRUTA (1.5€) · YOGURT (2€) |
+| Principal | PASTA (3EUR) · ARROZ (2EUR) · ALUBIAS (4EUR) |
+| Secundario | CARNE (3EUR) · PESCADO (1.5EUR) · HAMBURGUESA (4EUR) |
+| Postre | CAFE (1EUR) · FRUTA (1.5EUR) · YOGURT (2EUR) |
 | Extras | NACHOS · PAN · REFRESCO |
 
-### 🌙 Cena
+### Cena
 | Plato | Opciones |
 |---|---|
-| Principal | SOPA (3€) · ENSALADA (2.5€) · SALMON (6€) |
-| Secundario | POLLO (4€) · CORDERO (5€) · VEGETARIANO (3.5€) |
-| Postre | HELADO (2€) · TARTA (3€) · FLAN (2.5€) |
+| Principal | SOPA (3EUR) · ENSALADA (2.5EUR) · SALMON (6EUR) |
+| Secundario | POLLO (4EUR) · CORDERO (5EUR) · VEGETARIANO (3.5EUR) |
+| Postre | HELADO (2EUR) · TARTA (3EUR) · FLAN (2.5EUR) |
 | Extras | VINO · AGUA · CAFE |
 
 ---
 
-## ⚙️ Características técnicas
+## Caracteristicas tecnicas
 
-- ✅ **JavaScript puro** — sin dependencias externas
-- ✅ **Validación con `while`** — no avanza hasta input correcto
-- ✅ **Case-insensitive** — `pasta`, `PASTA`, `Pasta` son equivalentes
-- ✅ **Mensajes aleatorios** — feedback diferente en cada elección
-- ✅ **Gestión de errores** — mensajes claros en cada paso
-- ✅ **Extras opcionales** — el usuario puede añadir o saltar
-- ✅ **Factura final** — muestra todos los platos, precios y total
-- ✅ **Cancelación segura** — el usuario puede salir en cualquier momento
+- JavaScript puro — sin dependencias externas
+- Validacion con `while` — no avanza hasta input correcto
+- Case-insensitive — `pasta`, `PASTA`, `Pasta` son equivalentes
+- Mensajes aleatorios — feedback diferente en cada eleccion
+- Gestion de errores — mensajes claros en cada paso
+- Extras opcionales — el usuario puede anadir o saltar
+- Factura final — muestra todos los platos, precios y total
+- Cancelacion segura — el usuario puede salir en cualquier momento
 
 ---
 
-## 📁 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 dinner-menu/
-├── index.html       ← Página de inicio con botón para lanzar
-├── dinner-menu.js   ← Toda la lógica de la aplicación
-└── README.md        ← Este archivo
+├── index.html       <- Pagina de inicio con boton para lanzar
+├── dinner-menu.js   <- Toda la logica de la aplicacion
+└── README.md        <- Este archivo
 ```
 
 ---
 
-## 👩‍💻 Tecnologías
+## Tecnologias
 
 - HTML5
 - CSS3
@@ -98,7 +98,6 @@ dinner-menu/
 
 ---
 
-## 📬 Contacto
+## Autora
 
-Desarrollado como ejercicio del Bootcamp Full Stack · **Open Consultech**  
-[www.openconsultech.net](https://www.openconsultech.net)
+Miguelina Rosario — Bootcamp Full Stack
